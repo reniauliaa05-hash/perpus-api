@@ -1,0 +1,6 @@
+{
+    "name": "user/perpus",
+    "require": {
+        "dompdf/dompdf": "^3.1"
+    }
+}
